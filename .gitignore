@@ -1,0 +1,7 @@
+build/
+lib/build/
+lib/dist/
+lib/nbproject/
+*.class
+*.db
+.DS_Store
